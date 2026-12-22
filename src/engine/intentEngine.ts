@@ -231,7 +231,7 @@ function defaultSizeForType(type: WidgetType): { w: number; h: number } {
     case 'countdown':
       return { w: 320, h: 232 };
     case 'todo':
-      return { w: 320, h: 256 };
+      return { w: 320, h: 280 };
     case 'weather':
       return { w: 304, h: 224 };
     case 'tracker':
