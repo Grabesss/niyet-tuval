@@ -1,10 +1,10 @@
-# NiyetTuval — AI-Native Kişisel Tuval
+﻿# NiyetTuval — AI-Native Kişisel Tuval
 
 YZM301 — Yazılım Mühendisliği Gerçekleme ve Test **Bonus Ödev (AI-Native Tuval)** kapsamında geliştirilmiş, kullanıcının doğal dildeki (yazılı veya sesli) niyetini güvenli JSON şemasıyla etkileşimli kutulara dönüştüren web uygulaması.
 
 - **Canlı Uygulama (GitHub Pages):** `https://grabesss.github.io/niyet-tuval/` *(yayınlandıktan sonra aktif)*
 - **GitHub Repo:** `https://github.com/Grabesss/niyet-tuval`
-- **Demo Video (YouTube, 1–3 dk):** `[YouTube Demo Video — Yüklenince Güncellenecek]` *(yerel kayıt: `demo-video/niyet-tuval-demo.webm`)*
+- **Demo Video (YouTube, 1–3 dk):** `https://youtu.be/SOPKG4SN-jk` https://youtu.be/SOPKG4SN-jk
 
 ---
 

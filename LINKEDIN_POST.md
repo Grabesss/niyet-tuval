@@ -1,4 +1,4 @@
-# LinkedIn Paylaşım Taslağı — NiyetTuval (YZM301 Bonus Ödev)
+﻿# LinkedIn Paylaşım Taslağı — NiyetTuval (YZM301 Bonus Ödev)
 
 Dr. Nurettin Şenyer hocamızın **YZM301 – Yazılım Mühendisliği Gerçekleme ve Test** dersinde konuştuğumuz *"Niyet artık doğrudan ürüne dönüşüyor"* fikrinden yola çıkarak **NiyetTuval** adlı AI-native kişisel web tuvalini geliştirdim.
 
@@ -11,7 +11,7 @@ Uygulama bomboş bir tuvalle açılıyor. Türkçe yazarak ya da sesli komutla n
 - **Maliyet ve şeffaflık:** API anahtarı gerektirmeyen yerel deterministik motor (~1 ms, \$0 maliyet) + isteğe bağlı tarayıcı tarafı Gemini Flash / OpenRouter (`temperature: 0`) desteği.
 
 Bağlantılar:
-- 🎬 Demo Video (YouTube): `[YouTube linkini buraya ekle]`
+- 🎬 Demo Video (YouTube): https://youtu.be/SOPKG4SN-jk
 - 🌐 Canlı Uygulama: `https://grabesss.github.io/niyet-tuval/`
 - 💻 Kaynak Kod (GitHub): `https://github.com/Grabesss/niyet-tuval`
 
