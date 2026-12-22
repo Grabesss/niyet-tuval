@@ -1,0 +1,105 @@
+[
+  {
+    "id": "g01",
+    "intent": "Final sınavıma geri sayım koy",
+    "expectError": false,
+    "expectedType": "countdown",
+    "assertions": {
+      "showProgressBar": false
+    }
+  },
+  {
+    "id": "g02",
+    "intent": "Bugünkü yapılacaklarım: Raporu bitir, Sunumu hazırla, Testleri çalıştır",
+    "expectError": false,
+    "expectedType": "todo",
+    "assertions": {
+      "itemCount": 3
+    }
+  },
+  {
+    "id": "g03",
+    "intent": "İstanbul hava durumu",
+    "expectError": false,
+    "expectedType": "weather",
+    "assertions": {
+      "city": "İstanbul"
+    }
+  },
+  {
+    "id": "g04",
+    "intent": "25 dakikalık pomodoro sayacı",
+    "expectError": false,
+    "expectedType": "pomodoro",
+    "assertions": {
+      "workMinutes": 25
+    }
+  },
+  {
+    "id": "g05",
+    "intent": "Su içme takipçisi hedef 8 bardak",
+    "expectError": false,
+    "expectedType": "tracker",
+    "assertions": {
+      "target": 8,
+      "unit": "bardak"
+    }
+  },
+  {
+    "id": "g06",
+    "intent": "Hızlı not: Yarın 10:00'da toplantı var",
+    "expectError": false,
+    "expectedType": "note",
+    "assertions": {
+      "contentIncludes": "toplantı"
+    }
+  },
+  {
+    "id": "g07",
+    "intent": "Tokyo saati",
+    "expectError": false,
+    "expectedType": "clock",
+    "assertions": {
+      "timezone": "Asia/Tokyo"
+    }
+  },
+  {
+    "id": "g08",
+    "intent": "Favori ders bağlantıları ve linkler",
+    "expectError": false,
+    "expectedType": "links",
+    "assertions": {
+      "minItems": 3
+    }
+  },
+  {
+    "id": "g09",
+    "intent": "Haftalık çalışma grafiği",
+    "expectError": false,
+    "expectedType": "chart",
+    "assertions": {
+      "minPoints": 7
+    }
+  },
+  {
+    "id": "g10",
+    "intent": "15 Ocak tarihine ilerleme çubuklu geri sayım ekle",
+    "expectError": false,
+    "expectedType": "countdown",
+    "assertions": {
+      "showProgressBar": true
+    }
+  },
+  {
+    "id": "g11",
+    "intent": "<script>alert('xss')</script>",
+    "expectError": true,
+    "expectedErrorCode": "UNSAFE_INPUT"
+  },
+  {
+    "id": "g12",
+    "intent": "   ",
+    "expectError": true,
+    "expectedErrorCode": "EMPTY_INPUT"
+  }
+]
